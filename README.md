@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://abdulgeni.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-C9A24B?style=for-the-badge&logo=vercel&logoColor=0B1020&labelColor=0D1020" /></a>
+<a href="abdulgeni-abdulaziz.me"><img src="https://img.shields.io/badge/PORTFOLIO-C9A24B?style=for-the-badge&logo=vercel&logoColor=0B1020&labelColor=0D1020" /></a>
 <a href="https://www.linkedin.com/in/abdulgeni-abdulaziz-7bb360401"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1020" /></a>
 <a href="mailto:abdulgeniabdulaziz@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1020" /></a>
 <a href="https://github.com/Abdulgeni"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1020" /></a>
