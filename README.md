@@ -57,7 +57,7 @@ class Abdulgeni:
 | At a glance | |
 |---|---|
 | 🧭 **Building since** | 2023 |
-| 📦 **Public repositories** | 40+, with 20 live deployments |
+| 📦 **Public repositories** | 50, with 10 live deployments |
 | 🧪 **Standard** | Automated tests, CI and written docs on flagship repos |
 | 🎓 **Education** | BSc Computer Science & Engineering, Adama Science and Technology University (expected July 2027) |
 | 🗣️ **Languages** | English, Arabic, Turkish (fluent) · Amharic, Afaan Oromo (native) |
